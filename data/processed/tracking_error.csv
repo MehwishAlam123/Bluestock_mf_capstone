@@ -1,0 +1,15 @@
+amfi_code,scheme,benchmark,tracking_error_pct,information_ratio
+148567,Mirae Asset Large Cap Fund,NIFTY50,19.4,1.29
+148567,Mirae Asset Large Cap Fund,NIFTY100,18.97,1.26
+100033,HDFC Mid-Cap Opportunities Fund,NIFTY50,22.98,1.09
+100033,HDFC Mid-Cap Opportunities Fund,NIFTY100,22.87,1.06
+120505,ICICI Pru Midcap Fund,NIFTY50,23.31,1.17
+120505,ICICI Pru Midcap Fund,NIFTY100,23.2,1.13
+120843,Kotak Flexicap Fund,NIFTY50,20.51,1.23
+120843,Kotak Flexicap Fund,NIFTY100,20.64,1.17
+119094,Axis Midcap Fund,NIFTY50,23.71,1.0
+119094,Axis Midcap Fund,NIFTY100,23.77,0.96
+118635,Nippon India ETF Nifty 50 BeES,NIFTY50,18.4,0.71
+118635,Nippon India ETF Nifty 50 BeES,NIFTY100,18.31,0.66
+102885,UTI Nifty 50 Index Fund,NIFTY50,18.19,0.82
+102885,UTI Nifty 50 Index Fund,NIFTY100,18.37,0.76
