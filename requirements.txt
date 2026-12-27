@@ -7,3 +7,4 @@ sqlalchemy>=2.0
 scipy>=1.10
 requests>=2.30
 jupyter
+reportlab>=4.0
