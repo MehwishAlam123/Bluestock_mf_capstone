@@ -12,7 +12,7 @@ measures fund performance and risk, and shows the results in a 4-page Power BI d
 |---|---|
 | `data/raw/` | The 10 provided CSV datasets and 6 live NAV files fetched from mfapi.in |
 | `data/processed/` | Cleaned CSVs and all computed results (returns, Sharpe, drawdown, VaR, scorecard and more) |
-| `data/db/` | `bluestock_mf.db`, the SQLite database (not uploaded to GitHub, rebuilt by the pipeline) |
+| `data/db/` | `bluestock_mf.db`, the SQLite database (included in the repository, and rebuilt by the pipeline) |
 | `scripts/` | The pipeline: `etl_pipeline.py`, `compute_metrics.py`, `run_pipeline.py`, `live_nav_fetch.py`, `data_ingestion.py`, `recommender.py` |
 | `sql/` | `schema.sql` (10 tables) and `queries.sql` (10 analytical queries) |
 | `notebooks/` | 5 notebooks: ingestion, cleaning, EDA, performance analytics, advanced analytics |
